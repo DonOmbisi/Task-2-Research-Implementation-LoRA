@@ -1,0 +1,5 @@
+# CPU-only PyTorch
+torch==2.10.0+cpu
+torchvision==0.15.2+cpu
+torchaudio==2.1.2+cpu
+
